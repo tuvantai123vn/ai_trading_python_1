@@ -1,0 +1,9 @@
+{
+  "PORT": 4000,
+  "MONGO_URI": "mongodb://127.0.0.1:27017/trading_ai",
+  "JWT_SECRET": "change_me_dev_secret",
+  "BINANCE_API_KEY": "your_testnet_key",
+  "BINANCE_API_SECRET": "your_testnet_secret",
+  "BINANCE_BASE_URL": "https://testnet.binancefuture.com",
+  "PYTHON_AI_URL": "http://127.0.0.1:8000"
+}
